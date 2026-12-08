@@ -1,0 +1,1 @@
+"""MediLens backend application package."""
